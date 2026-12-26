@@ -1,0 +1,21 @@
+:root {
+  --midnight: #0b1020;
+  --amethyst: #211a38;
+  --champagne: #d4b483;
+  --lavender: #b8a5e3;
+  --ivory: #f5f1e8;
+  --lavender-light: #E6D5FF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--midnight);
+  color: var(--ivory);
+  font-family: Arial, Helvetica, sans-serif;
+}
